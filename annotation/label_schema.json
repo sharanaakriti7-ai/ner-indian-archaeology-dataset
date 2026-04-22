@@ -1,0 +1,54 @@
+{
+  "description": "BIO tagging schema for Named Entity Recognition on Code-Mixed Indian Archaeological Texts",
+  "format": "BIO (Begin–Inside–Outside)",
+  "version": "1.0",
+  "labels": {
+    "O": {
+      "full_name": "Outside",
+      "description": "Token does not belong to any named entity"
+    },
+    "B-PER": {
+      "full_name": "Beginning of Person / Period Entity",
+      "description": "First token of a historical period, dynasty, or era (e.g., 'Harappan', 'Gupta', 'Mauryan', '2600 BCE')"
+    },
+    "I-PER": {
+      "full_name": "Inside of Person / Period Entity",
+      "description": "Continuation token of a historical period entity (e.g., 'Age' in 'Iron Age')"
+    },
+    "B-LOC": {
+      "full_name": "Beginning of Location Entity",
+      "description": "First token of a geographical location, excavation site, or region (e.g., 'Harappa', 'Mohenjo-daro', 'Indus')"
+    },
+    "I-LOC": {
+      "full_name": "Inside of Location Entity",
+      "description": "Continuation token of a location entity (e.g., 'Valley' in 'Indus Valley')"
+    },
+    "B-ART": {
+      "full_name": "Beginning of Artifact Entity",
+      "description": "First token of an archaeological artifact or material object (e.g., 'terracotta', 'faience', 'bronze', 'stone')"
+    },
+    "I-ART": {
+      "full_name": "Inside of Artifact Entity",
+      "description": "Continuation token of an artifact entity"
+    },
+    "B-MAT": {
+      "full_name": "Beginning of Material Entity",
+      "description": "First token of a raw material or elemental substance (e.g., 'copper', 'bronze', 'flint', 'hematite', 'arsenic')"
+    },
+    "I-MAT": {
+      "full_name": "Inside of Material Entity",
+      "description": "Continuation token of a material entity"
+    },
+    "B-CON": {
+      "full_name": "Beginning of Context Entity",
+      "description": "First token of an excavation context reference (e.g., 'trench', 'layer', 'burial', 'deposit')"
+    },
+    "I-CON": {
+      "full_name": "Inside of Context Entity",
+      "description": "Continuation token of an excavation context entity (e.g., '5' in 'trench 5', 'pit' in 'burial pit')"
+    }
+  },
+  "entity_types_summary": ["PER", "LOC", "ART", "MAT", "CON"],
+  "total_label_count": 11,
+  "notes": "PER is used broadly to cover historical periods, dynasties, and dated eras in archaeological texts — not individual persons."
+}
